@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Amzonlite</h1>
+    <label for="">enter product price </label>
+    <input type="number" name="" id="price">
+    <br></br>
+    <label for="">Entr the product quantity </label>
+    <input type="number" name="" id="qn">
+    <br></br>
+    <button onclick ="getBill()">calculate bill</button>
+    <br><br>
+    <button onclick ="getDiscont1()">Apply10% discount</button>
+    <button>apply 20% discount</button>
+    <button>apply 30% discount</button>
+    <h2 id="result"></h2>
+    <script>
+           var price=document.getElementById("price");
+           var qn=document.getElementById("qn");
+           var result=document.getElementById("result");
+           let totalbill=0
+           function getBill() {
+            totalbill=(price.value)*(qn.value);
+            result.innerHTML="total bill: "+totalbill;
+
+           }
+           function getDiscont1() {
+            if(totalbill>1000){
+                var discount=totalbill*0.10
+                result.innerHTML="total bill:"+totalbill+
+                "<br>discount 10% :"+discount+"<br>Final Bill : "+(totalbill-discount)+
+                "<br><button>proceed to pay</button>"
+            }else{
+                alert("add items worth"+(1000-totalbill)+"to your cart")
+            }
+           }
+
+    </script>
+    
+</body>
+</html>

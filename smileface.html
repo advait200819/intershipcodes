@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    .circle{
+        width: 500px;
+        height: 500px;
+        background-color: yellow;
+        border-radius:500px;
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        position:relative;
+        
+        
+         }
+    .eye1{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(0, 0, 0);
+        margin: 10px;
+        border-radius: 50px;
+       margin-top: 100px; 
+        transition:0.4s;
+        
+
+        }
+    .eye2{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(0, 0, 0);
+        margin: 10px;
+        border-radius: 50px;
+        margin-top: 100px;
+       transition:0.4s; 
+        }
+        .tounge{
+    width:200px;
+    height:100px;
+    border-bottom:12px solid rgb(246, 10, 10);
+    border-radius:0 0 100px 100px;
+    position:absolute;
+    margin-top:280px;
+    transition:0.4s;
+}
+.circle:hover .tounge {
+    transform:scale(1.3);
+}
+
+.circle:hover .eye1 {
+    transform:scale(1.3);
+}
+
+.circle:hover .eye2 {
+    transform:scale(1.3);
+}
+        
+</style>
+
+
+
+
+
+</head>
+<body>
+    <div class="circle">
+        <div class="eye1"></div>
+        <div class="eye2"></div>
+        <div class="tounge"></div>
+
+    </div>
+    
+</body>
+</html>

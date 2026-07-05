@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+   <h1>login form</h1>
+   <b><label for="username">Username</label></b>
+   <br>
+   <input type="text" name="" id="username" placeholder="enter username">
+  <br> <br>
+  <b><label for="password">Password</label></b>
+  <br>
+   <input type="password" name="password" id="password" placeholder="password">
+   <br> <br>
+   <button type="button" onclick="checkattempt()">login</button>
+    </form>
+    <h1 id="msg"></h1>
+   <script>
+   let a=0;
+   let user="admin"
+   let pass="admin"
+   
+  var username=document.getElementById("username")
+  var password=document.getElementById("password")
+  var msg=document.getElementById("msg")
+    function checkattempt(){
+        a++
+        if(a<=3){
+            if(username.value==user && password.value==pass)
+            {
+                msg.innerHTML="login successfully !!"
+                document.getElementById("msg")
+            }
+            else 
+            {
+                msg.innerHTML="login failed !!"
+                Document.getElementById("msg")
+            }
+         
+        }
+        else
+        {
+           msg.innerHTML="3 attempt are over. Now, you cannot login"
+           document.getElementById('button')
+            document.getElementById('msg')
+
+             }
+
+    }
+</script>
+</body>
+</html>

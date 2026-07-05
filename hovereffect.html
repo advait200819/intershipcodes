@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hover Cards</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+body{
+    background:#ececec;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap: 25px;
+   
+}
+
+.card{
+    width:220px;
+    height:280px;
+    background:white;
+    border-radius:20px;
+    text-align:center;
+    padding-top:30px;
+    transition:0.4s;
+    cursor:pointer;
+    
+}
+
+.circle{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    margin:auto;
+    transition:0.4s;
+}
+
+/* Gradient Circles */
+
+.c1{
+    background:linear-gradient(45deg,#c1ea06,#ee2a7b,#6228d7);
+}
+
+.c2{
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+}
+
+.c3{
+    background:linear-gradient(45deg,#1DB954,#1f4d2f);
+    
+}
+
+.c4{
+    background:linear-gradient(45deg,#ff0101,#eb4d4d);
+}
+
+.c5{
+    background:linear-gradient(45deg,#fc4a1a,#f7b733);
+}
+
+.c6{
+    background:linear-gradient(45deg,#8e2de2,#4a00e0);
+}
+
+.card h2 {
+    margin-top:25px;
+}
+
+.card p{
+    margin-top:15px;
+    color:gray;
+    
+}
+
+/* Hover Effect */
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(0,0,0,0.3);
+   
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <div class="circle c1"></div>
+        <h2>Instagram</h2>
+        <p>Hover Me</p>
+    </div>
+
+    <div class="card">
+        <div class="circle c2"></div>
+        <h2>Facebook</h2>
+        <p>Hover Me</p>
+    </div>
+
+    <div class="card">
+        <div class="circle c3"></div>
+        <h2>Spotify</h2>
+        <p>Hover Me</p>
+    </div>
+
+    <div class="card">
+        <div class="circle c4"></div>
+        <h2>YouTube</h2>
+        <p>Hover Me</p>
+    </div>
+
+    <div class="card">
+        <div class="circle c5"></div>
+        <h2>Netflix</h2>
+        <p>Hover Me</p>
+    </div>
+
+    <div class="card">
+        <div class="circle c6"></div>
+        <h2>GitHub</h2>
+        <p>Hover Me</p>
+    </div>
+
+</div>
+
+</body>
+</html>
